@@ -1,9 +1,11 @@
-# hello.py - a simple Python program for the Intro-to-GitHub repository
+# Intro-to-GitHub
 
-def greet(name):
-    return f"Hello, {name}!"
+This repository is for my assignment on Git and GitHub. It shows how to create a repository, upload files, and manage changes using Git and GitHub.
 
+## Contents
+- `hello.py` - a simple Python program
+- `notes.txt` - short notes about Git commands
+- `about.md` - a short introduction about me
 
-if __name__ == "__main__":
-    print("Hello, GitHub!")
-    print(greet("Samuel"))
+## Author
+Samuel Edrian T. Zapata
